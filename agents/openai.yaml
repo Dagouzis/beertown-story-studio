@@ -1,0 +1,4 @@
+interface:
+  display_name: "扎啤小镇 · 方块人短剧工坊"
+  short_description: "用圆柱头方块人、低机位和按词切镜拍一集中文小镇规则怪谈短剧"
+  default_prompt: "使用 $beertown-story-studio 帮我拍一集约 40 秒的中文方块人短剧，镇规是连续挥两次手就会掉快递。先拍头顶的巨物，再切手和表情。"

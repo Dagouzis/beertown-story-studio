@@ -1,0 +1,437 @@
+{
+  "scene": "square",
+  "beats": [
+    {
+      "id": "b1",
+      "camera": "omen",
+      "props": [
+        "big"
+      ],
+      "pause_after_s": 0.12,
+      "words": [
+        "在这个小镇",
+        "连",
+        "挥",
+        "两下",
+        "就掉",
+        "快递"
+      ],
+      "highlight": {
+        "w0": {"color":"gold", "suffix":"这个小镇"},
+        "w3": "gold",
+        "w5": "alert"
+      },
+      "events": [
+        {
+          "actor": "li",
+          "action": "wave",
+          "anchor": "w2",
+          "expect": "挥"
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w1",
+          "expect": "连",
+          "camera": "close"
+        },
+        {
+          "anchor": "w4",
+          "expect": "就掉",
+          "camera": "duo"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "camera": "lan_face",
+      "props": [
+        "parcel"
+      ],
+      "pause_after_s": 0.2,
+      "words": [
+        "小蓝",
+        "不信",
+        "他",
+        "挥",
+        "了一下",
+        "又",
+        "挥",
+        "了一下",
+        "咚",
+        "一个",
+        "黄箱子",
+        "砸在",
+        "我俩中间"
+      ],
+      "highlight": {
+        "w0": "gold",
+        "w3": "gold",
+        "w6": "alert",
+        "w8": "alert",
+        "w10": "gold",
+        "w11": "alert"
+      },
+      "events": [
+        {
+          "actor": "lan",
+          "action": "wave",
+          "anchor": "w3",
+          "expect": "挥",
+          "occurrence": 1
+        },
+        {
+          "actor": "lan",
+          "action": "wave",
+          "anchor": "w6",
+          "expect": "挥",
+          "occurrence": 2
+        },
+        {
+          "actor": "lan",
+          "action": "drop",
+          "anchor": "w8",
+          "expect": "咚",
+          "pre_roll_s": 0.38,
+          "prop": "parcel"
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w3",
+          "expect": "挥",
+          "camera": "lan_wave"
+        },
+        {
+          "anchor": "w6",
+          "expect": "挥",
+          "camera": "hand"
+        },
+        {
+          "anchor": "w7",
+          "expect": "了一下",
+          "camera": "duo"
+        },
+        {
+          "anchor": "w11",
+          "expect": "砸在",
+          "camera": "overhead"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "camera": "close",
+      "props": [
+        "parcel",
+        "sign"
+      ],
+      "pause_after_s": 0.14,
+      "words": [
+        "可我",
+        "偏偏",
+        "是",
+        "车站的",
+        "送别员",
+        "每天",
+        "八十班车",
+        "我得",
+        "挥",
+        "多少次手"
+      ],
+      "highlight": {
+        "w1": "gold",
+        "w4": "gold",
+        "w6": "gold",
+        "w9": "alert"
+      },
+      "events": [
+        {
+          "actor": "li",
+          "action": "point_self",
+          "anchor": "w0",
+          "expect": "可我"
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w3",
+          "expect": "车站的",
+          "camera": "station"
+        },
+        {
+          "anchor": "w5",
+          "expect": "每天",
+          "camera": "street"
+        },
+        {
+          "anchor": "w7",
+          "expect": "我得",
+          "camera": "li_face"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "camera": "duo",
+      "props": [
+        "parcel"
+      ],
+      "pause_after_s": 0.16,
+      "words": [
+        "快跑",
+        "快跑",
+        "第一声",
+        "是小蓝喊的",
+        "第二声",
+        "是我喊的",
+        "可谁",
+        "也没跑",
+        "箱子里",
+        "有人",
+        "敲门"
+      ],
+      "highlight": {
+        "w0": "gold",
+        "w1": "alert",
+        "w2": "gold",
+        "w4": "gold",
+        "w7": "alert",
+        "w10": "alert"
+      },
+      "events": [
+        {
+          "actor": "lan",
+          "action": "jump",
+          "anchor": "w0",
+          "expect": "快跑",
+          "occurrence": 1
+        },
+        {
+          "actor": "li",
+          "action": "jump",
+          "anchor": "w1",
+          "expect": "快跑",
+          "occurrence": 2
+        },
+        {
+          "actor": "parcel",
+          "action": "shake",
+          "anchor": "w10",
+          "expect": "敲门"
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w2",
+          "expect": "第一声",
+          "camera": "lan_face"
+        },
+        {
+          "anchor": "w4",
+          "expect": "第二声",
+          "camera": "li_face"
+        },
+        {
+          "anchor": "w6",
+          "expect": "可谁",
+          "camera": "overhead"
+        },
+        {
+          "anchor": "w8",
+          "expect": "箱子里",
+          "camera": "label"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "camera": "box",
+      "props": [
+        "parcel"
+      ],
+      "pause_after_s": 0.5,
+      "words": [
+        "我试着",
+        "挥",
+        "了一下",
+        "箱子",
+        "晃了",
+        "一下",
+        "我没再",
+        "挥手",
+        "它却自己",
+        "晃了",
+        "第二下"
+      ],
+      "highlight": {
+        "w1": "gold",
+        "w4": "alert",
+        "w7": "gold",
+        "w8": "alert",
+        "w10": "alert"
+      },
+      "events": [
+        {
+          "actor": "li",
+          "action": "wave",
+          "anchor": "w1",
+          "expect": "挥"
+        },
+        {
+          "actor": "parcel",
+          "action": "shake",
+          "anchor": "w4",
+          "expect": "晃了",
+          "occurrence": 1
+        },
+        {
+          "actor": "parcel",
+          "action": "shake",
+          "anchor": "w9",
+          "expect": "晃了",
+          "occurrence": 2
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w3",
+          "expect": "箱子",
+          "camera": "label"
+        },
+        {
+          "anchor": "w6",
+          "expect": "我没再",
+          "camera": "li_face"
+        },
+        {
+          "anchor": "w8",
+          "expect": "它却自己",
+          "camera": "box"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "camera": "box",
+      "props": [
+        "parcel"
+      ],
+      "pause_after_s": 0.16,
+      "words": [
+        "盖子",
+        "开了",
+        "里面",
+        "站着一个",
+        "小小的",
+        "快递员",
+        "他冲我",
+        "挥",
+        "了一下",
+        "又",
+        "挥",
+        "了一下"
+      ],
+      "highlight": {
+        "w1": "gold",
+        "w3": "gold",
+        "w5": "twist",
+        "w7": "gold",
+        "w10": "alert"
+      },
+      "events": [
+        {
+          "actor": "parcel",
+          "action": "open",
+          "anchor": "w1",
+          "expect": "开了"
+        },
+        {
+          "actor": "mini",
+          "action": "wave",
+          "anchor": "w7",
+          "expect": "挥",
+          "occurrence": 1
+        },
+        {
+          "actor": "mini",
+          "action": "wave",
+          "anchor": "w10",
+          "expect": "挥",
+          "occurrence": 2
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w2",
+          "expect": "里面",
+          "camera": "reveal"
+        },
+        {
+          "anchor": "w5",
+          "expect": "快递员",
+          "camera": "mini_face"
+        },
+        {
+          "anchor": "w6",
+          "expect": "他冲我",
+          "camera": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "camera": "wide",
+      "props": [
+        "parcel",
+        "big"
+      ],
+      "pause_after_s": 0.55,
+      "words": [
+        "我俩",
+        "一抬头",
+        "天上",
+        "那只新箱子",
+        "刚好",
+        "装得下我俩",
+        "这回",
+        "咱俩",
+        "包邮"
+      ],
+      "highlight": {
+        "w1": "gold",
+        "w3": "alert",
+        "w4": "gold",
+        "w8": "twist"
+      },
+      "events": [
+        {
+          "actor": "li",
+          "action": "look_up",
+          "anchor": "w1",
+          "expect": "一抬头",
+          "prop": "big"
+        },
+        {
+          "actor": "lan",
+          "action": "look_up",
+          "anchor": "w1",
+          "expect": "一抬头",
+          "prop": "big"
+        }
+      ],
+      "cuts": [
+        {
+          "anchor": "w2",
+          "expect": "天上",
+          "camera": "teeth"
+        },
+        {
+          "anchor": "w4",
+          "expect": "刚好",
+          "camera": "ending"
+        }
+      ]
+    }
+  ]
+}

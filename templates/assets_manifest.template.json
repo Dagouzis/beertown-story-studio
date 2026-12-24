@@ -1,0 +1,147 @@
+{
+  "title": "第二声再见",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": {
+    "square": "站前广场。浅米石砖，四到六层的砖红、蓝绿和赭黄临街店屋，深窗、雨棚、街灯、三角旗、方云和远楼。"
+  },
+  "characters": {
+    "li": {
+      "name": "栗子",
+      "place": "画面左侧",
+      "actions": [
+        "wave",
+        "jump",
+        "point_self",
+        "look_up"
+      ],
+      "costume": "短圆柱头，琥珀眼，深棕分束长发，黄花发夹，绛红邮务夹克配斜背带和深牛仔裤"
+    },
+    "lan": {
+      "name": "小蓝",
+      "place": "画面右侧",
+      "actions": [
+        "wave",
+        "jump",
+        "drop",
+        "look_up"
+      ],
+      "costume": "短圆柱头，简笔眉眼，海军蓝信封棒球帽，奶油色拼袖蓝外套，牛仔裤"
+    },
+    "mini": {
+      "name": "小小快递员",
+      "place": "小箱子里，开盖后出现",
+      "actions": [
+        "wave"
+      ],
+      "costume": "墨绿邮差帽和金边制服，脚下托台随箱盖升起"
+    }
+  },
+  "props": {
+    "parcel": {
+      "name": "正中落地的黄箱子",
+      "actions": [
+        "shake",
+        "open"
+      ]
+    },
+    "big": {
+      "name": "巨型吞件箱，开场预示、尾声悬停。琥珀眼、标签、滚轴齿、侧臂",
+      "actions": []
+    },
+    "sign": {
+      "name": "站前时刻牌，显示 08:05",
+      "actions": []
+    }
+  },
+  "actions": {
+    "wave": "挥手一次",
+    "jump": "惊跳",
+    "point_self": "指自己",
+    "look_up": "仰头看悬停大箱",
+    "drop": "小蓝触发包裹落地、飞屑和震屏",
+    "shake": "摇晃",
+    "open": "开盖露出小小快递员"
+  },
+  "impact_actions": [
+    "drop"
+  ],
+  "required_events": [
+    {
+      "beat": "b2",
+      "actor": "lan",
+      "action": "wave",
+      "count": 2
+    },
+    {
+      "beat": "b2",
+      "actor": "lan",
+      "action": "drop",
+      "prop": "parcel",
+      "count": 1
+    },
+    {
+      "beat": "b4",
+      "actor": "lan",
+      "action": "jump",
+      "occurrence": 1,
+      "count": 1
+    },
+    {
+      "beat": "b4",
+      "actor": "li",
+      "action": "jump",
+      "occurrence": 2,
+      "count": 1
+    },
+    {
+      "beat": "b6",
+      "actor": "parcel",
+      "action": "open",
+      "count": 1
+    },
+    {
+      "beat": "b6",
+      "actor": "mini",
+      "action": "wave",
+      "count": 2
+    },
+    {
+      "beat": "b7",
+      "actor": "li",
+      "action": "look_up",
+      "prop": "big",
+      "count": 1
+    },
+    {
+      "beat": "b7",
+      "actor": "lan",
+      "action": "look_up",
+      "prop": "big",
+      "count": 1
+    }
+  ],
+  "cameras_9x16": {
+    "omen": "贴地仰拍吞件箱，后拉露出人和楼的尺寸差",
+    "street": "斜俯冲入广场，两人和店屋同框",
+    "wide": "低位双人全景，预留头顶空间",
+    "duo": "双人中景，中间留出箱子落点",
+    "close": "栗子半身，露出手势及斜挎带",
+    "li_face": "栗子正脸与神态",
+    "lan_face": "小蓝的反应，保留帽檐下的眼睛",
+    "lan_wave": "小蓝稍侧身挥手，给外侧手臂留空",
+    "hand": "跟第二次举手，手和表情同框",
+    "station": "车站红色电子牌及公交标记，镜头前推",
+    "box": "看清栗子和箱盖的相对位置",
+    "label": "箱子正面运单特写",
+    "overhead": "高位俯拍地砖和落点",
+    "reveal": "箱中小人全貌和托台",
+    "mini_face": "小邮差帽子与脸",
+    "teeth": "贴近吞件箱滚轴和眼睛",
+    "ending": "后拉，巨物下的两人和小邮差同框"
+  },
+  "rights": "随包几何、脸、纹理和动作全部由本包代码构建。替换资源时逐件补来源和使用范围。"
+}
